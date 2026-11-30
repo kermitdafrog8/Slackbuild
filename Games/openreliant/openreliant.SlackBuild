@@ -81,7 +81,7 @@ find -L . \
 
 
 make build
-make install DESTDIR=$PKG
+#make install DESTDIR=$PKG
 
 rm -f $PKG/{,usr/}lib${LIBDIRSUFFIX}/*.la
 
