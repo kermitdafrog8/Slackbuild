@@ -25,7 +25,7 @@
 cd $(dirname $0) ; CWD=$(pwd)
 
 PRGNAM=gitbutler
-VERSION=${VERSION:-0.16.10}
+VERSION=${VERSION:-0.23.5}
 BUILD=${BUILD:-1}
 TAG=${TAG:-_SBo}
 PKGTYPE=${PKGTYPE:-tgz}
@@ -79,10 +79,8 @@ if [[ -f "$CWD/$VERSION.tar.gz" ]]; then
 else
 	tar xvf $CWD/$PRGNAM-$VERSION.tar.gz
 fi	
-tar xvf $CWD/$PRGNAM-vendored-sources-$VERSION.tar.xz -C $CWD
+tar xvf $CWD/$PRGNAM-vendored-sources-$VERSION.tar.?z* -C $CWD
 cd $PRGNAM-release-$VERSION
-
-wget https://static.crates.io/crates/javascriptcore-rs-sys@1.1.1
 
 chown -R root:root .
 find -L . \
@@ -160,7 +158,7 @@ cat $CWD/$PRGNAM.SlackBuild > $PKG/usr/doc/$PRGNAM-$VERSION/$PRGNAM.SlackBuild
 
 mkdir -p $PKG/install
 cat $CWD/slack-desc > $PKG/install/slack-desc
-rm *.crate
+#cat $CWD/doinst.sh > $PKG/install/doinst.sh
 
 cd $PKG
 /sbin/makepkg -l y -c n $OUTPUT/$PRGNAM-$VERSION-$ARCH-$BUILD$TAG.$PKGTYPE
