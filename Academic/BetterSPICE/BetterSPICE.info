@@ -1,0 +1,12 @@
+PRGNAM="BetterSPICE"
+VERSION="1.1.0"
+HOMEPAGE="https://bspicesim.com/"
+DOWNLOAD="https://github.com/arwidcool/BetterSPICE/releases/download/betterspice-v1.1.0/BetterSPICE-1.1.0-src.tar.gz
+          https://github.com/kermitdafrog8/Slackbuild/releases/download/v0.0.2/BetterSPICE-vendored-sources-1.1.0.tar.gz"
+MD5SUM="f36de6e4ed2d44d29c3cca6d58822eed \
+  b72cfade15cedbe6d9106766654b50a7"
+DOWNLOAD_ARM64=""
+MD5SUM_ARM64=""
+REQUIRES="webkit2gtk-4.1"
+MAINTAINER="Christopher Luck"
+EMAIL="kermitdafrog8@gmail.com"
