@@ -7,6 +7,6 @@ MD5SUM="cd1f77a0a328bc04c44f2e6f4a6cdddd \
   b72cfade15cedbe6d9106766654b50a7"
 DOWNLOAD_ARM64=""
 MD5SUM_ARM64=""
-REQUIRES="webkit2gtk-4.1"
+REQUIRES="webkit2gtk4.1"
 MAINTAINER="Christopher Luck"
 EMAIL="kermitdafrog8@gmail.com"
