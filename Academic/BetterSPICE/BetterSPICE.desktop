@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+NoDisplay=false
+Terminal=false
+Exec=usr/bin/betterspice
+Icon=/usr/share/BetterSPICE
+Name=BetterSPICE
+Comment=
+Categories=Science

@@ -1,12 +1,12 @@
 PRGNAM="ngspice"
-VERSION="44.2"
+VERSION="47"
 HOMEPAGE="http://ngspice.sourceforge.net/"
-DOWNLOAD="https://github.com/kermitdafrog8/Slackbuild/releases/download/v0.0.2/ngspice-44.2.tar.gz
-          https://github.com/kermitdafrog8/Slackbuild/releases/download/v0.0.2/ngspice-doc-44.tar.gz
-          https://github.com/kermitdafrog8/Slackbuild/releases/download/v0.0.2/ngspice-44-manual.pdf"
-MD5SUM="2f22f83c759afb5c8526fc029fdf891a
-        0dcd13d9015904176af9d1c4809c11ef
-        b0a5edacf40fb59dcebc0b48924b75fb"
+DOWNLOAD="https://github.com/kermitdafrog8/Slackbuild/releases/download/v0.0.2/ngspice-47.tar.gz
+          https://github.com/kermitdafrog8/Slackbuild/releases/download/v0.0.2/ngspice-doc-47.tar.gz
+          https://github.com/kermitdafrog8/Slackbuild/releases/download/v0.0.2/ngspice-47-manual.pdf"
+MD5SUM="ae9626cb4631ce90241a400aef42bf40 \
+  03db3acbee3725294f9d5d6940a22f05 \
+  cfb178b470647b10349261bd0e480db6"
 DOWNLOAD_x86_64=""
 MD5SUM_x86_64=""
 REQUIRES=""

@@ -2,3 +2,5 @@ A circuit simulator that runs while you draw, and answers to ngspice when you ne
 Wires show voltage and current as you edit, and microcontrollers run your program inside the circuit.
 One key runs a full transient, AC or DC analysis on the same schematic.
 A native app for Windows, macOS and Linux. 
+
+Requires ngspice to run but not to compile.
