@@ -1,10 +1,10 @@
 PRGNAM="dotnet-sdk-9.0"
-VERSION="9.0.315"
+VERSION="9.0.321"
 HOMEPAGE="https://dotnet.microsoft.com/"
-DOWNLOAD="https://builds.dotnet.microsoft.com/dotnet/Sdk/9.0.315/dotnet-sdk-9.0.315-linux-x64.tar.gz
-          https://builds.dotnet.microsoft.com/dotnet/Sdk/9.0.306/dotnet-sdk-9.0.306-linux-arm64.tar.gz"
-MD5SUM="2ba2bd06169ff6273633545cbe997384 \
-  0106c51aaa5e70ecbae4dc490ec34769"
+DOWNLOAD="https://builds.dotnet.microsoft.com/dotnet/Sdk/9.0.321/dotnet-sdk-9.0.321-linux-x64.tar.gz
+          https://builds.dotnet.microsoft.com/dotnet/Sdk/9.0.321/dotnet-sdk-9.0.321-linux-arm64.tar.gz"
+MD5SUM="bc57e174b27f2c2b534c6f52102e65e0 \
+  18f63a883501a4034788501f771bc7cc"
 DOWNLOAD_x86_64=""
 MD5SUM_x86_64=""
 REQUIRES=""

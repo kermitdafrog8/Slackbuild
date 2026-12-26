@@ -1,0 +1,12 @@
+PRGNAM="dotnet-sdk-11.0"
+VERSION="11.0.101"
+HOMEPAGE="https://dotnet.microsoft.com/"
+DOWNLOAD="https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-linux-x64.tar.gz
+          https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-linux-arm64.tar.gz"
+MD5SUM="d61de9628a4d2983773b95471933c902 \
+  e042b5cdb185bfa4900f90dc58f2ff77"
+DOWNLOAD_x86_64=""
+MD5SUM_x86_64=""
+REQUIRES=""
+MAINTAINER="Reza Talebi"
+EMAIL="reza.talebi.73@outlook.com"
