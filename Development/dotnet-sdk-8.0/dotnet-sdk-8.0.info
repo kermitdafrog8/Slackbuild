@@ -1,10 +1,10 @@
 PRGNAM="dotnet-sdk-8.0"
-VERSION="8.0.422"
+VERSION="8.0.428"
 HOMEPAGE="https://dotnet.microsoft.com/"
-DOWNLOAD="https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.422/dotnet-sdk-8.0.422-linux-x64.tar.gz \
-          https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.422/dotnet-sdk-8.0.422-linux-arm64.tar.gz"
-MD5SUM="746b7615d4e6a3aa4349e907e2b630d6 \
-        3e142239fadad2ae48cf238900bd2c93"
+DOWNLOAD="https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.428/dotnet-sdk-8.0.428-linux-x64.tar.gz \
+          https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.428/dotnet-sdk-8.0.428-linux-arm64.tar.gz"
+MD5SUM="4b2956227bd3ccdb0c66fa46430a86ec \
+  74567a821cf1f5cd5c8f88c516d87b56"
 DOWNLOAD_ARM64=""
 MD5SUM_ARM64=""
 REQUIRES=""

@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Slackware build script for dotnet-sdk-9.0.
+# Slackware build script for dotnet-sdk-10.0.
 #
 # Copyright 2024 Reza Talebi, Shahin Shahr, Iran.
 # All rights reserved.
@@ -26,7 +26,7 @@ cd $(dirname $0) ; CWD=$(pwd)
 
 PRGNAM=dotnet-sdk-10.0
 SRCNAM=dotnet-sdk
-VERSION=${VERSION:-10.0.301}
+VERSION=${VERSION:-10.0.405}
 BUILD=${BUILD:-1}
 TAG=${TAG:-_SBo}
 PKGTYPE=${PKGTYPE:-tgz}

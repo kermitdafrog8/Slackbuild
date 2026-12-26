@@ -1,0 +1,12 @@
+PRGNAM="dotnet-runtime-11.0"
+VERSION="11.0.1"
+HOMEPAGE="https://dotnet.microsoft.com/"
+DOWNLOAD="https://builds.dotnet.microsoft.com/dotnet/Runtime/11.0.1/dotnet-runtime-11.0.1-linux-x64.tar.gz \
+          https://builds.dotnet.microsoft.com/dotnet/Runtime/11.0.1/dotnet-runtime-11.0.1-linux-arm64.tar.gz"
+MD5SUM="640904ac7c0398e8ca00fa1cb12674ae \
+  2cb3357498eb7f5610ddd5478d8e21c5"
+DOWNLOAD_ARM64=""
+MD5SUM_ARM64=""
+REQUIRES=""
+MAINTAINER="Reza Talebi"
+EMAIL="reza.talebi.73@outlook.com"

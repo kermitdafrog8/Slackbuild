@@ -1,10 +1,10 @@
-PRGNAM="dotnet-sdk-9.0"
-VERSION="10.0.301"
+PRGNAM="dotnet-sdk-10.0"
+VERSION="10.0.405"
 HOMEPAGE="https://dotnet.microsoft.com/"
-DOWNLOAD="https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.301/dotnet-sdk-10.0.301-linux-x64.tar.gz
-          https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.301/dotnet-sdk-10.0.301-linux-arm64.tar.gz"
-MD5SUM="8830de6939200785eacf767ad006d684 \
-  63ddfc27d4ac7be645d532d9f406d851"
+DOWNLOAD="https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-linux-x64.tar.gz
+          https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-linux-arm64.tar.gz"
+MD5SUM="bc7d7b4cbb1f2cdb18afb01e9c436b88 \
+  3c33fc81de960f60798c5ce2d226b4dd"
 DOWNLOAD_x86_64=""
 MD5SUM_x86_64=""
 REQUIRES=""

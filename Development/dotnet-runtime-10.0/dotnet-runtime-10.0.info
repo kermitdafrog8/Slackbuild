@@ -1,10 +1,10 @@
 PRGNAM="dotnet-runtime-10.0"
-VERSION="10.0.9"
+VERSION="10.0.16"
 HOMEPAGE="https://dotnet.microsoft.com/"
-DOWNLOAD="https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.9/dotnet-runtime-10.0.9-linux-x64.tar.gz \
-          https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.9/dotnet-runtime-10.0.9-linux-arm64.tar.gz"
-MD5SUM="98029db4a8998635b960309ddf3772a2 \
-        d780763f23048158f00b6b6caa6df3fd"
+DOWNLOAD="https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.16/dotnet-runtime-10.0.16-linux-x64.tar.gz \
+          https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.16/dotnet-runtime-10.0.16-linux-arm64.tar.gz"
+MD5SUM="f3e28161093e9513ea2e6cdf744f408a \
+  9f19c4c2e0fbce6297b58a607fc26e9f"
 DOWNLOAD_ARM64=""
 MD5SUM_ARM64=""
 REQUIRES=""
