@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Slackware build script for Botan
+# Slackware build script for Botan2
 
 # Copyright (c) 2010-2022  Markus Reichelt, Aachen, DE
 # Copyright (c) 2023-2025  Gregory J. L. Tourte <artourter@gmail.com>
@@ -30,7 +30,8 @@
 
 cd $(dirname $0) ; CWD=$(pwd)
 
-PRGNAM=Botan
+PRGNAM=Botan2
+SRCNAM=Botan
 VERSION=${VERSION:-2.19.5}
 BUILD=${BUILD:-1}
 TAG=${TAG:-_SBo}
@@ -77,9 +78,9 @@ set -e
 rm -rf $PKG
 mkdir -p $TMP $PKG $OUTPUT
 cd $TMP
-rm -rf $PRGNAM-$VERSION
-tar xvf $CWD/$PRGNAM-$VERSION.tar.xz
-cd $PRGNAM-$VERSION
+rm -rf $SRCNAM-$VERSION
+tar xvf $CWD/$SRCNAM-$VERSION.tar.xz
+cd $SRCNAM-$VERSION
 chown -R root:root .
 find -L . \
   -perm /111 -a \! -perm 755 -a -exec chmod 755 {} + -o \

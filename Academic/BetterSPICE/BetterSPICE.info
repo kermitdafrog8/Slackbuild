@@ -2,9 +2,9 @@ PRGNAM="BetterSPICE"
 VERSION="1.2.0"
 HOMEPAGE="https://bspicesim.com/"
 DOWNLOAD="https://github.com/arwidcool/BetterSPICE/releases/download/betterspice-v1.2.0/BetterSPICE-1.2.0-src.tar.gz
-          https://github.com/kermitdafrog8/Slackbuild/releases/download/v0.0.2/BetterSPICE-vendored-sources-1.1.0.tar.gz"
+          https://github.com/kermitdafrog8/Slackbuild/releases/download/v0.0.2/BetterSPICE-vendored-sources-1.2.0.tar.gz"
 MD5SUM="cd1f77a0a328bc04c44f2e6f4a6cdddd \
-  b72cfade15cedbe6d9106766654b50a7"
+  61760e32e344ffa54174e8e7b909bb2d"
 DOWNLOAD_ARM64=""
 MD5SUM_ARM64=""
 REQUIRES="webkit2gtk4.1"
