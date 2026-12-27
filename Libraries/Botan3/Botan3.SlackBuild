@@ -31,6 +31,7 @@
 cd $(dirname $0) ; CWD=$(pwd)
 
 PRGNAM=Botan3
+SRCNAM=Botan
 VERSION=${VERSION:-3.14.1}
 BUILD=${BUILD:-1}
 TAG=${TAG:-_SBo}
@@ -77,9 +78,9 @@ set -e
 rm -rf $PKG
 mkdir -p $TMP $PKG $OUTPUT
 cd $TMP
-rm -rf $PRGNAM-$VERSION
-tar xvf $CWD/$PRGNAM-$VERSION.tar.xz
-cd $PRGNAM-$VERSION
+rm -rf $SRCNAM-$VERSION
+tar xvf $CWD/$SRCNAM-$VERSION.tar.xz
+cd $SRCNAM-$VERSION
 chown -R root:root .
 find -L . \
   -perm /111 -a \! -perm 755 -a -exec chmod 755 {} + -o \
